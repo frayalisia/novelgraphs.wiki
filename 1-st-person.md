@@ -5,4 +5,4 @@ Hard to be God | 10 | 911 | 124 | 0.14 | no
 Dorian Gray | 33 | 1687 | 3 | 0.0 | no
 Fight Club | 59 | 1218 | 1096 | 0.9 | yes
 Catcher in the Rye | | | | | yes
-Dharma Bums |  | | | | yes
+Dharma Bums | 123 | 2074 | 1424 | 0.69 | yes
