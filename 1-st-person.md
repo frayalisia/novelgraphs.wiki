@@ -7,3 +7,4 @@ Fight Club | 59 | 1218 | 1096 | 0.9 | yes
 Catcher in the Rye | 466 | 4163 | 3221 | 0.77 | yes
 Dharma Bums | 123 | 2074 | 1424 | 0.69 | yes
 Cat's Cradle | | | | | yes
+Great Gatsby | | | | | yes
