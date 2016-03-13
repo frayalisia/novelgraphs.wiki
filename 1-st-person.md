@@ -6,3 +6,4 @@ Dorian Gray | 33 | 1687 | 3 | 0.0 | no
 Fight Club | 59 | 1218 | 1096 | 0.9 | yes
 Catcher in the Rye | | | | | yes
 Dharma Bums | 123 | 2074 | 1424 | 0.69 | yes
+Cat's Cradle | | | | | yes
