@@ -8,7 +8,7 @@
 
 `tt = ng.Text('some text is here', tokenizer='', corenlp_path='path to file'))`
 
-**Parameters:** 
+_Parameters:_
 
 `tokenizer=None` - No tokenization.
 
