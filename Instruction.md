@@ -14,7 +14,7 @@
 
 `tokenizer=CoreNLP` - Stanford CoreNLP tokenization (by default).
 
-`tokenizer=NLTK`- NLTK tokenization.
+`tokenizer=nltk`- NLTK tokenization.
 
 **Import annotator**
 
