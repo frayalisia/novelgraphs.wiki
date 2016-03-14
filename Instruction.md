@@ -24,6 +24,6 @@ _Parameters:_
 
 `ann.annotate(tt)`
 
-**Table**
+**Annotated Table**
 
 `tt.tags`
