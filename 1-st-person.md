@@ -9,3 +9,6 @@ Dharma Bums | 123 | 2074 | 1424 | 0.69 | yes
 Cat's Cradle | 239 | 1396 | 918 | 0.66 | yes
 Great Gatsby | 125 | 1304 | 728 | 0.55 | yes
 One Flew Over the Cuckoo nest | 61 | 2183 | 1061 | 0.49 | yes
+Lolita | | | | | yes
+The Stranger | | | | | yes
+Nausea | | | | | yes
