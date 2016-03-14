@@ -6,7 +6,15 @@
 
 **Initialize Text**
 
-`tt = ng.Text('some text is here')`
+`tt = ng.Text('some text is here', tokenizer='', corenlp_path='path to file'))`
+
+**Parameters:** 
+
+`tokenizer=None` - No tokenization.
+
+`tokenizer=CoreNLP` - Stanford CoreNLP tokenization (by default).
+
+`tokenizer=NLTK`- NLTK tokenization.
 
 **Import annotator**
 
