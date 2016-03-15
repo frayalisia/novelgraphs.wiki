@@ -9,4 +9,5 @@ Cat's Cradle | 24min 11s
 Great Gatsby | 14min 40s
 One Flew Over the Cuckoo nest | 1h 18min 22s
 The Stranger | 9min 27s
-Nausea |
+Nausea | 5min 36s
+Breakfast at Tiffany | 1min 43s
