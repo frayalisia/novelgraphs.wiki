@@ -11,3 +11,4 @@ Great Gatsby | 125 | 1304 | 728 | 0.55 | yes
 One Flew Over the Cuckoo nest | 61 | 2183 | 1061 | 0.49 | yes
 The Stranger | 173 | 1406 | 1168 | 0.83 | yes
 Nausea | | | | | yes
+Breakfast at Tiffany | 45 | 842 | 400 | 0.48 | yes
