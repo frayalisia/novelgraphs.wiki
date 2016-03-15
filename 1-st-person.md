@@ -7,6 +7,7 @@ Metamorphosis | 2 | 89 | 12 | 0.13 | no
 Man and Sea | 3 | 470 | 269 | 0.57 | no 
 Lord of flies | 11 | 457 | 13 | 0.02 | no
 Fahrenheit 451 | 18 | 652 | 78 | 0.12 | no
+Little red | 0 | 6 | 2 | 0.33 | no
 Sherlock | 98 | 924 | 468 | 0.5 | yes
 Fight Club | 59 | 1218 | 1096 | 0.9 | yes
 Catcher in the Rye | 466 | 4163 | 3221 | 0.77 | yes
