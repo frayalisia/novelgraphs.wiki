@@ -20,3 +20,4 @@ Fahrenheit 451 | 2min 27s
 Oz | 2min 16s
 Brave new World | 3min 31s
 Little red | 26.6 s
+Solaris | 6min 59s
