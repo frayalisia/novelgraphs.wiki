@@ -29,6 +29,6 @@ Cat's Cradle | 239 | 1396 | 918 | 0.66 | yes
 Great Gatsby | 125 | 1304 | 728 | 0.55 | yes
 One Flew Over the Cuckoo nest | 61 | 2183 | 1061 | 0.49 | yes
 The Stranger | 173 | 1406 | 1168 | 0.83 | yes
-Breakfast at Tiffany | 45 | 842 | 434 | 0.52 | yes
+Breakfast at Tiffany | 45 | 842 | 384 | 0.45 | yes
 Solaris | 113 | 2222 | 1410 | 0.63 | yes
 Nausea | 61 | 2781 | 1279 | 0.46 | yes 
