@@ -12,9 +12,9 @@ _Parameters:_
 
 `tokenizer=None` - No tokenization.
 
-`tokenizer=CoreNLP` - Stanford CoreNLP tokenization (by default).
+`tokenizer='corenlp'` - Stanford CoreNLP tokenization (by default).
 
-`tokenizer=nltk`- NLTK tokenization.
+`tokenizer='nltk'`- NLTK tokenization.
 
 **Import annotator**
 
