@@ -23,7 +23,7 @@ Fahrenheit 451 | 18 | 652 | 78 | 0.12 | no
 Little red | 0 | 6 | 1 | 0.16 | no
 Sherlock | 98 | 924 | 468 | 0.5 | yes
 Fight Club | 59 | 1218 | 608 | 0.5 | yes
-Catcher in the Rye | 466 | 4163 | 3221 | 0.77 | yes
+Catcher in the Rye | 466 | 4163 | 3364 | 0.8 | yes
 Dharma Bums | 123 | 2074 | 1424 | 0.69 | yes
 Cat's Cradle | 239 | 1396 | 918 | 0.66 | yes
 Great Gatsby | 125 | 1304 | 728 | 0.55 | yes
