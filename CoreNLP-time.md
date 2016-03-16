@@ -1,14 +1,14 @@
 Text | Time |
 --- | --- |
 Alice | 1min 41s
-Hard to be God | 35min 44s
+Hard to be God | 4min 31s
 Dorian Gray | 3min 45s
 Fight Club | 2min 32s
 Cather in the Rye | 3min 52s
 Dharma Bums | 3min 23s
 Cat's Cradle | 2min 37s
 Great Gatsby | 2min 31s
-One Flew Over the Cuckoo nest | 1h 18min 22s
+One Flew Over the Cuckoo nest | 1h 18min 22s*
 The Stranger | 1min 50s
 Nausea | 6min 23s
 Breakfast at Tiffany | 1min 43s
