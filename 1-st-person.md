@@ -4,6 +4,12 @@ _1-st person_ text < 0.2 ~Context / PRP
 
 _3-d person_ text > 0.46 ~Context / PRP
 
+**Typical problems**:
+* missing quotation marks
+* indirect speech
+* inner monologue (Man and Sea)
+* wrong format of quotation marks
+
 Text | Speaking I | PRP | ~Context | ~Context / PRP | First person 
 --- | --- | --- | --- | --- | --- | ---
 Hard to be God | 10 | 911 | 124 | 0.14 | no 
