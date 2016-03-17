@@ -12,7 +12,7 @@ _3-d person_ text > 0.46 ~Context / PRP
 
 Text | Speaking I | PRP | ~Context | ~Context / PRP | First person 
 --- | --- | --- | --- | --- | --- | ---
-Hard to be God | 10 | 911 | 124 | 0.14 | no 
+Hard to be God | 10 | 899 | 403 | 0.44 | no 
 Dorian Gray | 33 | 1687 | 3 | 0.0 | no
 1984 | 6 | 461 | 46 | 0.09 | no
 Brave new world | 5 | 594 | 0 | 0.0 | no
