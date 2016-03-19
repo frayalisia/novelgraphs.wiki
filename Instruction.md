@@ -1,5 +1,11 @@
 ## How to use _novelgraphs_
 
+**Path to module**
+
+`import os, sys`
+
+`sys.path.insert(0, os.path.abspath('../novelgraphs/'))`
+
 **Import module**
 
 `import novelgraphs as ng`
