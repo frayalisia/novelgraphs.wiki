@@ -1,8 +1,8 @@
 **Result**:
 
-_1-st person_ text < 0.2 ~Context / PRP
+_3-st person_ text < 0.2 ~Context / PRP
 
-_3-d person_ text > 0.46 ~Context / PRP
+_1-d person_ text > 0.46 ~Context / PRP
 
 **Typical problems**:
 * missing quotation marks
