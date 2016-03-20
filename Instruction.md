@@ -52,3 +52,9 @@ tt.tags
 character_occurencies = text.tags.groupby('NerNpID').CharacterID.first().value_counts()
 character_occurencies.index = character_occurencies.index.map(lambda i: ' '.join(text.characters[i]))
 ```
+
+## How to extract quoted speech from text
+
+```python
+text.tags.groupby('QuotationID').Token.apply(' '.join)
+```
