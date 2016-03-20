@@ -12,7 +12,7 @@
 
 **Initialize Text**
 
-`tt = ng.Text('some text is here', tokenizer='', corenlp_path='path to file'))`
+`tt = ng.Text('some text is here', tokenizer='corenlp', corenlp_path='path to CoreNLP library'))`
 
 _Parameters:_
 
