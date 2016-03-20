@@ -46,6 +46,16 @@ ann.annotate(tt)
 tt.tags
 ```
 
+**Pipelining annotators**
+
+```python
+corenlp = ng.annotators.CoreNLP()
+nernpid = ng.annotators.NerNpID()
+quote = ng.annotators.Quote()
+pipeline = ng.annotators.Pipeline([corenlp, nernpid, quote])
+pipeline.annotate(tt)
+```
+
 ## How to calculate characters in text
 
 ```python
