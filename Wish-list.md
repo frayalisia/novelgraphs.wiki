@@ -6,6 +6,7 @@
       * _holly golaytly_
       * _holly_
       * _miss golaytly_
+- [ ] Identification narrator with character (by "I am ...", "My name is ...", "They called me ...")
 - [ ] Universal speaker
       * _Great to make it 'clever'_
 - [ ] Second "wave" of NER-annotation
