@@ -56,6 +56,17 @@ pipeline = ng.annotators.Pipeline([corenlp, nernpid, quote])
 pipeline.annotate(tt)
 ```
 
+**Extracting relations**
+
+```python
+sentences = ng.interaction.extractors.Sentences()
+count = ng.interaction.aggregators.Count()
+novelgraph = ng.NovelGraph(sentences, count)
+graph = novelgraph(text)
+import networkx as nx
+nx.draw_networkx(graph)
+```
+
 ## How to calculate characters in text
 
 ```python
