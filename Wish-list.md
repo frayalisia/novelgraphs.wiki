@@ -7,8 +7,7 @@
       * _holly_
       * _miss golaytly_
 - [ ] Identification narrator with character (by "I am ...", "My name is ...", "They called me ...")
-- [ ] Universal speaker
-      * _Great to make it 'clever'_
+- [ ] Intellectual rules for Universal speaker (distance between speech and context, check for words like 'speak\say' in context)
 - [ ] Second "wave" of NER-annotation
 - [ ] Russian instruments
 - [ ] Web-page with project
