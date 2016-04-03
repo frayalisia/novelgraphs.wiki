@@ -8,6 +8,7 @@
       * _miss golaytly_
 - [ ] Universal speaker
       * _Great to make it 'clever'_
+- [ ] Second "wave" of NER-annotation
 - [ ] Russian instruments
 - [ ] Web-page with project
 
