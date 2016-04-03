@@ -1,6 +1,5 @@
 # Wish list
 - [ ] Coreference resolution
-      * _Will help to uniquely identify characters_
 - [ ] Clustering (disambiguation) characters names
       * _h. golaytly_
       * _holly golaytly_
