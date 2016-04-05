@@ -59,11 +59,11 @@ pipeline.annotate(tt)
 **Extracting relations**
 
 ```python
+import networkx as nx
 sentences = ng.interaction.extractors.Sentences()
 count = ng.interaction.aggregators.Count()
 novelgraph = ng.NovelGraph(sentences, count)
 graph = novelgraph(text)
-import networkx as nx
 nx.draw_networkx(graph)
 ```
 
