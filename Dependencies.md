@@ -1,10 +1,11 @@
-Annotator | CoreNLP | NERNpID | Quote | FirstPerson | Character | Sentiment | AnimGender | GramNumb
---- | --- | --- | --- | --- | --- | --- | --- | --- | 
-CoreNLP | --- | | | | | | | 
-NERNpID | yes |--- | | | | | | 
-Quote | | | --- | | | | | 
-FirstPerson | yes | | yes | --- | | | | 
-Character | yes | yes | | yes | --- | | | 
-Sentiment | yes | | | | | --- | | 
-AnimGender | yes | | | | | | --- | 
-GramNumb | yes | | | | | | | ---
+Annotator | Dependencies | Dependencies | Dependencies |
+--- | --- | --- | --- |
+CoreNLP | 
+QuotationID | 
+NERNpID | CoreNLP | 
+Sentiment | CoreNLP | 
+AnimGender | CoreNLP | 
+GramNumb | CoreNLP | 
+DialogID | QuotationID |
+FirstPerson | CoreNLP | QuotationID |
+Character | CoreNLP | NERNpID | FirstPerson | 
