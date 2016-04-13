@@ -1,7 +1,7 @@
 # Wish list
 
-- [ ] <span color='red'>Balance of text</span>
-- [ ] Minimum threshold for character - 2 tokens in text
+- [ ] **Balance of text**
+- [ ] Minimum character threshold - 2 tokens
 - [ ] Coreference resolution
 - [ ] Clustering (disambiguation) characters names
       * _h. golaytly_
