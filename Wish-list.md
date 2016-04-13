@@ -1,7 +1,7 @@
 # Wish list
 
 - [ ] **Balance of text**
-- [ ] Minimum character threshold - 2 tokens
+- [ ] **Minimum character threshold - 2 tokens**
 - [ ] Coreference resolution
 - [ ] Clustering (disambiguation) characters names
       * _h. golaytly_
