@@ -1,5 +1,6 @@
 # Wish list
-- [ ] Balance of text
+
+- [ ] <span color='red'>Balance of text</span>
 - [ ] Minimum threshold for character - 2 tokens in text
 - [ ] Coreference resolution
 - [ ] Clustering (disambiguation) characters names
