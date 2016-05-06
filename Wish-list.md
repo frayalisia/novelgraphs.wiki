@@ -1,6 +1,6 @@
 # Wish list
 
-- [ ] **Balance of text**
+- [X] **Balance of text**
 - [ ] **Minimum character threshold - 2 tokens**
 - [ ] Coreference resolution
 - [ ] Clustering (disambiguation) characters names
