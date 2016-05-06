@@ -14,6 +14,6 @@
 - [ ] Add non-NER characters
 - [ ] Russian instruments
 - [ ] Web-page with project
-
+- [ ] обращения для различия персонажей
 
 ***
